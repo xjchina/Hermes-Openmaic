@@ -26,3 +26,12 @@ Thumbs.db
 # 日志
 *.log
 tmp-*.log
+
+# 中间产物文件（原始资料、提取文本、工具脚本、设计文档）
+doc1_output.txt
+doc2_output.txt
+read_docx.py
+teacher-x-openmaic-integration.md
+git-push.bat
+clone_myworkmaic.bat
+restore-myworkmaic.ps1
