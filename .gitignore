@@ -1,0 +1,28 @@
+# CodeBuddy 私有数据
+.codebuddy/
+
+# Node.js
+node_modules/
+.pnp
+.pnp.js
+
+# 环境变量（含 API Key）
+.env
+.env.local
+.env.*.local
+
+# Next.js
+.next/
+out/
+
+# 编译输出
+dist/
+build/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 日志
+*.log
+tmp-*.log

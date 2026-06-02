@@ -1,0 +1,50 @@
+# ============================================================
+# Hermes Agent 配置文件
+# 用于自定义教师智能体的行为和交互方式
+# 放置在数据目录下 (./data/config.yaml)
+# ============================================================
+
+# --- 智能体基础配置 ---
+agent:
+  name: "教师AI分身"
+  model: "deepseek-chat"
+  temperature: 0.4
+  max_tokens: 2000
+
+# --- 技能配置 ---
+skills:
+  enabled: true
+  auto_learn: true
+  max_skills: 100
+
+# --- 记忆配置 ---
+memory:
+  enabled: true
+  retention: "permanent"
+  max_size_mb: 200
+  auto_summarize: true
+
+# --- API 配置 ---
+api:
+  enabled: true
+  port: 8642
+  cors:
+    enabled: true
+    allowed_origins:
+      - "http://localhost:3001"
+      - "http://127.0.0.1:3001"
+  rate_limit:
+    enabled: true
+    requests_per_minute: 60
+
+# --- 知识库配置 ---
+knowledge_base:
+  enabled: true
+  auto_index: true
+  supported_formats:
+    - pdf
+    - docx
+    - pptx
+    - txt
+    - jpg
+    - png
